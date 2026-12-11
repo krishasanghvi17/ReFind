@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transitions and Animations</title>
+
+    <style>
+
+        /* GENERAL STYLING */
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            color: darkblue;
+        }
+
+        /* PROGRAM 1: TRANSITION TIMING FUNCTION */
+
+        .transition-box {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(244, 252, 135);
+            transition: width 2s, height 2s, transform 4s;
+        }
+
+        #div1 {
+            transition-timing-function: linear;
+        }
+
+        #div2 {
+            transition-timing-function: ease;
+        }
+
+        #div3 {
+            transition-timing-function: ease-in;
+        }
+
+        #div4 {
+            transition-timing-function: ease-out;
+        }
+
+        #div5 {
+            transition-timing-function: ease-in-out;
+        }
+
+        .transition-box:hover {
+            width: 300px;
+            height: 300px;
+            transform: rotate(180deg);
+        }
+
+        /* PROGRAM 2: MULTIPLE KEYFRAMES */
+
+        .animation-box {
+            width: 100px;
+            height: 100px;
+            background-color: peachpuff;
+            animation-name: example;
+            animation-duration: 4s;
+        }
+
+        @keyframes example {
+            0% {
+                background-color: peachpuff;
+            }
+
+            25% {
+                background-color: yellow;
+            }
+
+            50% {
+                background-color: green;
+            }
+
+            75% {
+                background-color: blue;
+            }
+
+            100% {
+                background-color: black;
+            }
+        }
+
+        /* PROGRAM 3: FROM AND TO ANIMATION */
+
+        .color-box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            animation-name: colorChange;
+            animation-duration: 4s;
+        }
+
+        @keyframes colorChange {
+            from {
+                background-color: red;
+            }
+
+            to {
+                background-color: yellow;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transitions and Animations</h1>
+
+    <hr>
+
+    <!-- PROGRAM 1 -->
+
+    <h2>1. Transition Timing Function</h2>
+
+    <p>
+        Hover over the boxes to see different
+        transition timing effects.
+    </p>
+
+    <div class="transition-box" id="div1">linear</div>
+    <br>
+
+    <div class="transition-box" id="div2">ease</div>
+    <br>
+
+    <div class="transition-box" id="div3">ease-in</div>
+    <br>
+
+    <div class="transition-box" id="div4">ease-out</div>
+    <br>
+
+    <div class="transition-box" id="div5">ease-in-out</div>
+    <br>
+
+    <hr>
+
+    <!-- PROGRAM 2 -->
+
+    <h2>2. CSS Animation Using Keyframes</h2>
+
+    <p>
+        The box changes its background colour
+        through five different stages.
+    </p>
+
+    <div class="animation-box"></div>
+
+    <p>
+        <b>Note:</b> When the animation finishes,
+        the box returns to its original colour.
+    </p>
+
+    <hr>
+
+    <!-- PROGRAM 3 -->
+
+    <h2>3. CSS Animation Using From and To</h2>
+
+    <p>
+        The box changes its background colour
+        from red to yellow.
+    </p>
+
+    <div class="color-box"></div>
+
+    <p>
+        <b>Note:</b> When the animation finishes,
+        the box returns to its original colour.
+    </p>
+
+</body>
+</html>

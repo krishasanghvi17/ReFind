@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body style="background-color: rgb(241, 254, 117); font-family: 'Times New Roman', Times, serif;">
+
+    <h1>Engineering College Student Registration</h1>
+
+    <form name="myform" id="myform">
+
+        <label for="student_name">Student Name:</label><br>
+        <input type="text" id="student_name" name="student_name"><br><br>
+
+        <label for="email">Email ID:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age"><br><br>
+
+        <label for="photo">Upload Photo:</label><br>
+        <input type="file" id="photo" name="photo"><br><br>
+
+        <label for="description">Address or Description:</label><br>
+        <textarea id="description" name="description" rows="4" cols="40"></textarea><br><br>
+
+        <label for="country">Country:</label><br>
+        <select id="country" name="country">
+            <option value="India">India</option>
+            <option value="Sri Lanka">Sri Lanka</option>
+            <option value="Australia">Australia</option>
+        </select><br><br>
+
+        <fieldset>
+            <legend>Choose an Engineering Course:</legend>
+
+            <input type="radio" id="computer" name="course" value="Computer Engineering">
+            <label for="computer">Computer Engineering</label><br>
+
+            <input type="radio" id="information" name="course" value="Information Technology">
+            <label for="information">Information Technology</label><br>
+
+            <input type="radio" id="electronics" name="course" value="Electronics Engineering">
+            <label for="electronics">Electronics Engineering</label>
+        </fieldset><br>
+
+        <input type="checkbox" id="confirm" name="confirm">
+        <label for="confirm">I confirm that the information is correct.</label><br><br>
+
+        <h2>Academic Details</h2>
+
+        <table border="1" cellpadding="6">
+            <caption>Academics</caption>
+
+            <tr>
+                <th>Student Name</th>
+                <td><input type="text" id="academic_name"></td>
+            </tr>
+
+            <tr>
+                <th>10th Marks or Percentage</th>
+                <td><input type="number" id="marks_10" step="any"></td>
+            </tr>
+
+            <tr>
+                <th>12th Marks or Percentage</th>
+                <td><input type="number" id="marks_12" step="any"></td>
+            </tr>
+
+            <tr>
+                <th>CET Score</th>
+                <td><input type="number" id="cet_score" step="any"></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <h2 id="success"></h2>
+
+    <div id="result"></div>
+
+    <!-- External JavaScript -->
+    <script src="merge.js"></script>
+
+</body>
+</html>
